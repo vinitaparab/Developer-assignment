@@ -1,0 +1,207 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e9e7ff, #f5f3ff, #e0e7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 25px;
+    color: #292747;
+}
+
+/* Main Container */
+.container {
+    background-color: #ffffff;
+    width: 650px;
+    max-width: 100%;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(73, 56, 130, 0.12);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #49358c;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+h2 {
+    color: #23845b;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+h3 {
+    color: #49358c;
+    margin: 25px 0 15px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #45415f;
+    font-weight: 600;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 22px;
+    border: 1px solid #d8d4eb;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #faf9ff;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #7656c9;
+    box-shadow: 0 0 0 3px rgba(118, 86, 201, 0.12);
+    background-color: #ffffff;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #6950b8, #49358c);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #49358c, #35246f);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(73, 53, 140, 0.2);
+}
+
+/* Hide Elements */
+.hidden {
+    display: none;
+}
+
+/* Success Section */
+#successSection {
+    text-align: center;
+}
+
+#successSection p {
+    color: #77738c;
+    margin-bottom: 20px;
+}
+
+/* Table Container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid #e5e1f2;
+    margin-bottom: 25px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+    min-width: 480px;
+}
+
+/* Table Heading */
+th {
+    background-color: #59439c;
+    color: #ffffff;
+    padding: 15px 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Table Data */
+td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #eeeaf7;
+    color: #45415f;
+}
+/* Delete Button */
+.delete-btn {
+    width: auto;
+    padding: 7px 13px;
+    background-color: #e85d75;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #c93652;
+    transform: scale(1.05);
+    box-shadow: none;
+}
+
+/* Alternate Rows */
+tbody tr:nth-child(even) {
+    background-color: #f6f4fc;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+    background-color: #ece7fa;
+}
+
+/* Last Row */
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Register Again Button */
+#registerAgain {
+    background: #292747;
+}
+
+#registerAgain:hover {
+    background: #413b69;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
